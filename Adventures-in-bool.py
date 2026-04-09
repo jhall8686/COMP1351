@@ -1,0 +1,3 @@
+import myfn
+
+myfn.myFunction()

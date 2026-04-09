@@ -1,0 +1,36 @@
+""" Circle moving diagonally and bouncing off of all walls
+    File Name: lab7.py
+    Author: Jackson Hall
+    Date: 10/2/23
+    Course: COMP 1351
+    Assignment: Lab 9
+    Collaborators: Based on starting code given in lab
+    Internet Source: NONE
+"""
+
+import dudraw
+
+dudraw.set_canvas_size(500,500)
+radius = 0.1
+x_center = 2*radius
+y_center = radius
+x_velocity = 0.01
+y_velocity = 0.02
+while True:
+    # clear the previous frame
+    dudraw.clear(dudraw.LIGHT_GRAY)
+    # draw the next frame of the animation
+    dudraw.filled_circle(x_center, y_center, radius)
+    # display the image for 50 milliseceonds, which is 20 frames per second
+    dudraw.show(50)
+    # prepare for next frame by advancing the position of the circle
+    x_center = x_center + x_velocity
+    y_center = y_center + y_velocity
+    if x_center + radius > 1:
+        x_velocity = -x_velocity
+    if y_center + radius > 1:
+        y_velocity = -y_velocity
+    if x_center - radius < 0:
+        x_velocity = -x_velocity
+    if y_center - radius < 0:
+        y_velocity = - y_velocity

@@ -1,0 +1,9 @@
+MATH,2070,Intro to Differential Equations,4,B+
+COMP,1351,Intro to Programming I,3,A
+PHYS,1212,University Physics II,5,A
+ENGR,1622,Intro to Mechatronics I,4,A-
+ENCE,2101,Digital Design,3,B-
+ENGR,1633,Intro to Mechatronics II,4,A
+INTS,1710,Intro to International Politics,4,A-
+ENGR,1611,Intro to Mechanics and CAD,4,A
+MATH,2080,Calculus of Several Variables,4,A-
